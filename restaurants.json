@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Campus Cafe",
+    "cuisine": "Fast Food",
+    "price": "₹80–150",
+    "rating": 4.1,
+    "best_dish": "Cheese Sandwich",
+    "tags": ["cheesy", "budget", "snacks", "quick bite"],
+    "location": "Near Main Gate",
+    "image": "https://i.imgur.com/yxYw2nD.jpg",
+    "dish_image": "https://i.imgur.com/7JxY8jd.jpg"
+  },
+  {
+    "name": "Sharma's Dhaba",
+    "cuisine": "North Indian",
+    "price": "₹100–180",
+    "rating": 4.3,
+    "best_dish": "Veg Thali",
+    "tags": ["comfort food", "filling", "budget", "thali"],
+    "location": "Opposite Bus Stop",
+    "image": "https://i.imgur.com/8tVYxPj.jpg",
+    "dish_image": "https://i.imgur.com/QkjYr9E.jpg"
+  },
+  {
+    "name": "Amigos Cafe",
+    "cuisine": "Italian",
+    "price": "₹120–250",
+    "rating": 4.5,
+    "best_dish": "Cheese Burst Pizza",
+    "tags": ["cheesy", "date spot", "snacks", "hangout"],
+    "location": "College Road",
+    "image": "https://i.imgur.com/dM0k5jJ.jpg",
+    "dish_image": "https://i.imgur.com/X34jwUW.jpg"
+  },
+  {
+    "name": "Tandoori Tales",
+    "cuisine": "North Indian",
+    "price": "₹150–300",
+    "rating": 4.2,
+    "best_dish": "Chicken Tandoori",
+    "tags": ["spicy", "non-veg", "dinner", "heavy"],
+    "location": "Near Hostel Area",
+    "image": "https://i.imgur.com/uS2OhTC.jpg",
+    "dish_image": "https://i.imgur.com/ZWtBGcS.jpg"
+  },
+  {
+    "name": "Biryani Brothers",
+    "cuisine": "Hyderabadi",
+    "price": "₹130–220",
+    "rating": 4.6,
+    "best_dish": "Chicken Biryani",
+    "tags": ["spicy", "flavourful", "non-veg", "lunch"],
+    "location": "Market Lane",
+    "image": "https://i.imgur.com/Ou8Wm7j.jpg",
+    "dish_image": "https://i.imgur.com/f7yhHzZ.jpg"
+  }
+,
+  {
+    "name": "Healthy Bowl Co.",
+    "cuisine": "Healthy",
+    "price": "₹120–200",
+    "rating": 4.0,
+    "best_dish": "Protein Salad Bowl",
+    "tags": ["healthy", "diet", "light", "clean eating"],
+    "location": "Inside Sports Complex"
+  },
+  {
+    "name": "Bombay Chaat House",
+    "cuisine": "Street Food",
+    "price": "₹40–100",
+    "rating": 4.4,
+    "best_dish": "Pani Puri",
+    "tags": ["street food", "spicy", "budget", "snacks"],
+    "location": "Market Street"
+  },
+  {
+    "name": "Dosa Junction",
+    "cuisine": "South Indian",
+    "price": "₹80–160",
+    "rating": 4.3,
+    "best_dish": "Masala Dosa",
+    "tags": ["light", "crispy", "budget", "breakfast"],
+    "location": "Near Library"
+  },
+  {
+    "name": "The Momos Factory",
+    "cuisine": "Tibetan",
+    "price": "₹70–140",
+    "rating": 4.2,
+    "best_dish": "Fried Momos",
+    "tags": ["snacks", "spicy", "cheap", "evening"],
+    "location": "College Circle"
+  },
+  {
+    "name": "Midnight Maggi Point",
+    "cuisine": "Fast Food",
+    "price": "₹40–120",
+    "rating": 4.5,
+    "best_dish": "Cheese Maggi",
+    "tags": ["late-night", "cheesy", "quick", "budget"],
+    "location": "Behind Hostel"
+  },
+  {
+    "name": "Roll Express",
+    "cuisine": "Street Food",
+    "price": "₹60–140",
+    "rating": 4.1,
+    "best_dish": "Chicken Kathi Roll",
+    "tags": ["non-veg", "spicy", "snacks", "on-the-go"],
+    "location": "Bus Stop Lane"
+  },
+  {
+    "name": "Thirsty Tales Juice Bar",
+    "cuisine": "Beverages",
+    "price": "₹50–150",
+    "rating": 4.0,
+    "best_dish": "Cold Coffee",
+    "tags": ["refreshing", "sweet", "summer", "light"],
+    "location": "Food Court"
+  },
+  {
+    "name": "Chinese Bowl",
+    "cuisine": "Chinese",
+    "price": "₹100–180",
+    "rating": 4.2,
+    "best_dish": "Veg Hakka Noodles",
+    "tags": ["spicy", "saucy", "filling", "comfort"],
+    "location": "Main Market"
+  },
+  {
+    "name": "Pizza Hotspot",
+    "cuisine": "Italian",
+    "price": "₹150–300",
+    "rating": 4.4,
+    "best_dish": "Margherita Pizza",
+    "tags": ["cheesy", "hangout", "date spot", "evening"],
+    "location": "City Center"
+  },
+  {
+    "name": "Punjabi Rasoi",
+    "cuisine": "North Indian",
+    "price": "₹120–220",
+    "rating": 4.3,
+    "best_dish": "Chole Bhature",
+    "tags": ["spicy", "comfort", "heavy", "lunch"],
+    "location": "Near College Gate"
+  },
+  {
+    "name": "Budget Bites Tiffin",
+    "cuisine": "Home Style",
+    "price": "₹80–120",
+    "rating": 4.0,
+    "best_dish": "Home Thali",
+    "tags": ["budget", "homely", "daily", "simple"],
+    "location": "Hostel Road"
+  },
+  {
+    "name": "Cafe Mocha Vibes",
+    "cuisine": "Cafe",
+    "price": "₹120–250",
+    "rating": 4.5,
+    "best_dish": "Hot Chocolate",
+    "tags": ["sweet", "relaxing", "work-friendly", "evening"],
+    "location": "Tech Park Lane"
+  },
+  {
+    "name": "Andhra Spice Hub",
+    "cuisine": "South Indian",
+    "price": "₹100–200",
+    "rating": 4.2,
+    "best_dish": "Andhra Meals",
+    "tags": ["spicy", "authentic", "lunch", "flavourful"],
+    "location": "Near Highway"
+  },
+  {
+    "name": "Noodle Nation",
+    "cuisine": "Chinese",
+    "price": "₹110–190",
+    "rating": 4.1,
+    "best_dish": "Schezuan Noodles",
+    "tags": ["spicy", "hot", "filling", "evening"],
+    "location": "Shopping Complex"
+  },
+  {
+    "name": "Sweet Tooth Bakery",
+    "cuisine": "Bakery",
+    "price": "₹40–120",
+    "rating": 4.6,
+    "best_dish": "Chocolate Brownie",
+    "tags": ["dessert", "sweet", "treat", "comfort"],
+    "location": "Near Station Road"
+  }
+]
